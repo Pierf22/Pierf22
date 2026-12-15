@@ -78,6 +78,9 @@ I’m passionate about technology—especially where <b>AI and cybersecurity</b>
   <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=bash" alt="Bash" />
   </a>
+  <a href="https://planning.wiki/ref/pddl" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/PDDL-5C2D91?style=for-the-badge&logoColor=white" alt="PDDL" height="40" />
+  </a>
 </p>
 
 
@@ -89,7 +92,7 @@ I’m passionate about technology—especially where <b>AI and cybersecurity</b>
     <img src="https://cdn.prod.website-files.com/66cf2bfc3ed15b02da0ca770/66d07240057721394308addd_Logo%20(1).svg" alt="Crewia" width="40" height="40" />
   </a>
   <a href="https://cheshirecat.ai/" target="_blank" rel="noreferrer">
-    <img src="https://cheshirecat.ai/wp-content/uploads/2023/10/Logo-Cheshire-Cat.svg" alt="CheshireCat" width="40" height="40" />
+    <img src="https://avatars.githubusercontent.com/u/135242343?v=4" alt="CheshireCat" width="40" height="40" />
   </a>
   <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=django" alt="Django" />
@@ -125,10 +128,22 @@ I’m passionate about technology—especially where <b>AI and cybersecurity</b>
     <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" />
   </a>
   <a href="https://ionicframework.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Ionic_Logo.svg/1024px-Ionic_Logo.svg.png" alt="Ionic" width="70" height="30" />
+    <img src="https://skillicons.dev/icons?i=ionic" alt="Ionic" />
   </a>
   <a href="https://mariadb.org/" target="_blank" rel="noreferrer">
     <img src="https://mariadb.com/wp-content/uploads/2019/11/mariadb-logo-vertical_blue.svg" alt="MariaDB" width="40" height="40" />
+  </a>
+  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=flask" alt="Flask" />
+  </a>
+  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" />
+  </a>
+  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" />
+  </a>
+  <a href="https://keras.io/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/keras/D00000" alt="Keras" width="40" height="40" />
   </a>
 </p>
 
