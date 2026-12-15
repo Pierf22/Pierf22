@@ -1,6 +1,15 @@
-# 👨🏻‍💻 **Pierfrancesco Napoli**
-**`Full Stack Enthusiast`** **`Student`**
-**`Graduated in Computer Science `**
+<div align="center">
+
+# 👨🏻‍💻 Pierfrancesco Napoli
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=6C8EEF&center=true&vCenter=true&width=640&height=42&lines=Full+Stack+Enthusiast;Computer+Science+Graduate;MSc+Student+in+AI+%26+Computer+Science;Passionate+about+AI+%26+Cybersecurity" alt="Full Stack Enthusiast | Computer Science Graduate | MSc Student in AI & Computer Science | Passionate about AI & Cybersecurity" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Pierf22&color=6c8eef&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+
+</div>
+
 ## 🔮 Profile
 <div>
   <img align="right" src="https://media1.tenor.com/m/Ua_HXLVNIi8AAAAC/emo.gif" width="460" style="margin-left: 40px; margin-bottom: 20px;">
@@ -9,7 +18,7 @@ My name is Pierfrancesco.<br>
 I'm a <b>23-year-old Italian Computer Science graduate</b> from <a href="https://github.com/DeMaCS-UNICAL">@DeMaCS-UNICAL</a>, currently pursuing a <b>Master’s in Artificial Intelligence and Computer Science</b>.<br>
 I work part-time at <a href="https://github.com/altrama">@altrama</a>, building innovative AI solutions.<br>
 <br>
-I’m passionate about technology—especially where <b>AI and cybersecurity</b> meet.<br> 
+I’m passionate about technology, especially where <b>AI and cybersecurity</b> meet.<br>
 <br><br>
   </p>
 </div>
@@ -19,7 +28,7 @@ I’m passionate about technology—especially where <b>AI and cybersecurity</b>
     <img alt="Download my CV" title="Download my CV" src="https://img.shields.io/badge/My%20CV-0077B5?style=for-the-badge&logo=readthedocs&logoColor=fff&color=blue"/>
 </a>
     <a href="https://gitlab.com/Pierf22" target="_blank">
-        <img alt="GitLab" title="Visit my GitLab profile" src="https://img.shields.io/badge/Gitlab -Pierf22-FCA121?style=for-the-badge&logo=GitLab&logoColor=white"/>
+        <img alt="GitLab" title="Visit my GitLab profile" src="https://img.shields.io/badge/GitLab-Pierf22-FCA121?style=for-the-badge&logo=gitlab&logoColor=white"/>
     </a>
     <a href="mailto:pier.napoli@yahoo.it">
         <img alt="Yahoo!" title="Send me an email" src="https://img.shields.io/badge/Yahoo!-pier.napoli@yahoo.it-9D79D2?style=for-the-badge&logo=yahoo&logoColor=white"/>
