@@ -4,10 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=6C8EEF&center=true&vCenter=true&width=640&height=42&lines=Full+Stack+Enthusiast;Computer+Science+Graduate;MSc+Student+in+AI+%26+Computer+Science;Passionate+about+AI+%26+Cybersecurity" alt="Full Stack Enthusiast | Computer Science Graduate | MSc Student in AI & Computer Science | Passionate about AI & Cybersecurity" />
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Pierf22&color=6c8eef&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-
 </div>
 
 ## 🔮 Profile
