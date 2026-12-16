@@ -4,11 +4,26 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=6C8EEF&center=true&vCenter=true&width=640&height=42&lines=Full+Stack+Enthusiast;Computer+Science+Graduate;MSc+Student+in+AI+%26+Computer+Science;Passionate+about+AI+%26+Cybersecurity" alt="Full Stack Enthusiast | Computer Science Graduate | MSc Student in AI & Computer Science | Passionate about AI & Cybersecurity" />
 
+<p>
+<a href="https://github.com/Pierf22/Pierf22/blob/3376a63ff62b5d89ae286d1e5cc89be924935e00/Napoli-Pierfrancesco-CV.pdf" target="_blank">
+    <img alt="Download my CV" title="Download my CV" src="https://img.shields.io/badge/My%20CV-0077B5?style=for-the-badge&logo=readthedocs&logoColor=fff&color=blue"/>
+</a>
+<a href="https://gitlab.com/Pierf22" target="_blank">
+    <img alt="GitLab" title="Visit my GitLab profile" src="https://img.shields.io/badge/GitLab-Pierf22-FCA121?style=for-the-badge&logo=gitlab&logoColor=white"/>
+</a>
+<a href="mailto:pier.napoli@yahoo.it">
+    <img alt="Yahoo!" title="Send me an email" src="https://img.shields.io/badge/Yahoo!-pier.napoli@yahoo.it-9D79D2?style=for-the-badge&logo=yahoo&logoColor=white"/>
+</a>
+<a href="https://discord.com/users/1211690539959975948">
+    <img alt="Discord" title="Connect on Discord" src="https://img.shields.io/badge/Discord-pierf_22-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+</p>
+
 </div>
 
 ## 🔮 Profile
 <div>
-  <img align="right" src="https://media1.tenor.com/m/Ua_HXLVNIi8AAAAC/emo.gif" width="460" style="margin-left: 40px; margin-bottom: 20px;">
+  <img align="right" src="https://media1.tenor.com/m/Ua_HXLVNIi8AAAAC/emo.gif" width="440" style="margin-left: 40px; margin-bottom: 20px;">
   <p align="left">
 My name is Pierfrancesco.<br>
 I'm a <b>23-year-old Italian Computer Science graduate</b> from <a href="https://github.com/DeMaCS-UNICAL">@DeMaCS-UNICAL</a>, currently pursuing a <b>Master’s in Artificial Intelligence and Computer Science</b>.<br>
@@ -19,34 +34,67 @@ I’m passionate about technology, especially where <b>AI and cybersecurity</b> 
   </p>
 </div>
 
-<p align="center" style="display: inline-flex; flex-wrap: wrap; gap: 50px;">
-<a href="https://github.com/Pierf22/Pierf22/blob/3376a63ff62b5d89ae286d1e5cc89be924935e00/Napoli-Pierfrancesco-CV.pdf" target="_blank">
-    <img alt="Download my CV" title="Download my CV" src="https://img.shields.io/badge/My%20CV-0077B5?style=for-the-badge&logo=readthedocs&logoColor=fff&color=blue"/>
-</a>
-    <a href="https://gitlab.com/Pierf22" target="_blank">
-        <img alt="GitLab" title="Visit my GitLab profile" src="https://img.shields.io/badge/GitLab-Pierf22-FCA121?style=for-the-badge&logo=gitlab&logoColor=white"/>
-    </a>
-    <a href="mailto:pier.napoli@yahoo.it">
-        <img alt="Yahoo!" title="Send me an email" src="https://img.shields.io/badge/Yahoo!-pier.napoli@yahoo.it-9D79D2?style=for-the-badge&logo=yahoo&logoColor=white"/>
-    </a>
-<a href="https://discord.com/users/1211690539959975948">
-    <img alt="Discord" title="Connect on Discord" src="https://img.shields.io/badge/Discord-pierf_22-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
+## 🚀 Featured Projects
 
-
-</p>
-
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Pierf22/Secure-ASP" target="_blank">
+        <img src="assets/projects/secure-asp.jpg" width="100%" alt="Secure-ASP preview"/>
+      </a>
+      <h3 align="center">🛡️ Secure-ASP</h3>
+      <p align="center">Secure management and sharing of digitally signed ASP encodings, with identity verification through digital certificates. Computer Science thesis.</p>
+      <p align="center">
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Pierf22/MultiAgentsTradingSystem" target="_blank">
+        <img src="assets/projects/trading-system.jpg" width="100%" alt="Multi-Agent Trading System preview"/>
+      </a>
+      <h3 align="center">📈 Multi-Agent Trading System</h3>
+      <p align="center">Autonomous multi-agent pipeline that scores risk, analyses markets and executes trades on Alpaca, orchestrated with LangGraph.</p>
+      <p align="center">
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+        <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-FF6F00?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Pierf22/OnlyCards" target="_blank">
+        <img src="assets/projects/onlycards.jpg" width="100%" alt="OnlyCards preview"/>
+      </a>
+      <h3 align="center">🃏 OnlyCards</h3>
+      <p align="center">Full-stack trading-card marketplace: a Jetpack Compose Android app, an Angular web client and a Spring Boot backend. Graded 30/30.</p>
+      <p align="center">
+        <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+        <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Pierf22/Tron-Battle" target="_blank">
+        <img src="assets/projects/tron-battle.jpg" width="100%" alt="Tron-Battle preview"/>
+      </a>
+      <h3 align="center">🏍️ Tron-Battle</h3>
+      <p align="center">A real-time Tron game driven by four utility-based intelligent agents competing on a shared grid.</p>
+      <p align="center">
+        <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+        <img alt="AI Agents" src="https://img.shields.io/badge/AI_Agents-5C2D91?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## :computer: Domains of Interest
 * Cybersecurity
 * Artificial Intelligence
 * Frontend and Backend Web Development
-* Mobile Developement
-
-
-
-
+* Mobile Development
 
 ## 🖋️ Languages I know
 <p align="left">
@@ -87,9 +135,6 @@ I’m passionate about technology, especially where <b>AI and cybersecurity</b> 
     <img src="https://img.shields.io/badge/PDDL-5C2D91?style=for-the-badge&logoColor=white" alt="PDDL" height="40" />
   </a>
 </p>
-
-
-
 
 ## 🧭 Technologies I Use
 <p align="left">
@@ -151,6 +196,3 @@ I’m passionate about technology, especially where <b>AI and cybersecurity</b> 
     <img src="https://cdn.simpleicons.org/keras/D00000" alt="Keras" width="40" height="40" />
   </a>
 </p>
-
-
-
